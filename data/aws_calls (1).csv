@@ -1,0 +1,16 @@
+service,operation,request_id,latency_ms,status,est_cost_usd
+comprehend,DetectSentiment,359c0bfb-faf9-41f3-a9e1-5cef7f36a585,507,OK,0.0008
+comprehend,DetectEntities,20a9f957-45c9-4610-a16c-d93d69d6a6e4,174,OK,0.0008
+comprehend,DetectKeyPhrases,c2f81efb-2c56-41ae-8175-a3b93c84ff30,172,OK,0.0008
+bedrock-runtime,Converse,cf0458b3-6ad4-48ae-b324-5953b0445a06,1206,OK,1.638e-05
+translate,TranslateText,b4d26d47-3e2b-4dd4-9549-bf3e8d456ad6,688,OK,0.013035
+comprehend,DetectSentiment,90215398-df7e-43ae-85bd-fcbfdb5be428,474,OK,0.0009000000000000001
+comprehend,DetectEntities,4a69288f-b708-47a6-b524-5d6367e1ddb3,176,OK,0.0009000000000000001
+comprehend,DetectKeyPhrases,cf89f683-35dd-412e-96e3-877be45d85f6,177,OK,0.0009000000000000001
+bedrock-runtime,Converse,2ce94957-9d6c-41a9-be4b-33782065bdef,1146,OK,1.75e-05
+translate,TranslateText,5a11bc61-75c3-4307-85c5-44deacdf23e5,626,OK,0.011085000000000001
+comprehend,DetectSentiment,60914611-d429-48b9-811a-642e2c7d0483,443,OK,0.0008
+comprehend,DetectEntities,5b2934a2-4a13-4cd6-8f23-566a597d29a7,172,OK,0.0008
+comprehend,DetectKeyPhrases,b3fb254d-1337-4318-9172-1f7fe6d7cf37,176,OK,0.0008
+bedrock-runtime,Converse,6904cceb-bca3-497f-8a62-357cdda4f102,1221,OK,1.8095e-05
+bedrock-runtime,Converse,11982177-44fa-4069-b619-c0e77f6a7d54,1219,OK,2.632e-05
